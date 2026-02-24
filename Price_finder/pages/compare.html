@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Hub - GrocerCompare</title>
+    <link rel="stylesheet" href="../styles/common.css">
+    <link rel="stylesheet" href="../styles/dashboard.css">
+    <link rel="stylesheet" href="../styles/compare.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="top-navbar">
+            <a href="index.html" class="logo">
+                <i data-lucide="shopping-basket" style="color: #3B82F6;"></i>
+                GrocerCompare
+            </a>
+            <nav class="main-nav">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="products.html" class="active">Products</a>
+            </nav>
+            <div class="top-search">
+                <input type="text" placeholder="Search for groceries...">
+            </div>
+            <div class="user-actions">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop"
+                    alt="User" class="user-avatar">
+            </div>
+        </header>
+
+        <div class="layout-body">
+            <aside class="sidebar">
+                <ul class="sidebar-menu">
+                    <li class="sidebar-item">
+                        <a href="dashboard.html" class="sidebar-link">
+                            <i data-lucide="layout-dashboard"></i>
+                            Dashboard
+                        </a>
+                    </li>
+                    <li class="sidebar-item">
+                        <a href="products.html" class="sidebar-link active">
+                            <i data-lucide="shopping-bag"></i>
+                            Products
+                        </a>
+                    </li>
+                    <li class="sidebar-item">
+                        <a href="#" class="sidebar-link">
+                            <i data-lucide="shopping-cart"></i>
+                            Cart
+                        </a>
+                    </li>
+                    <li class="sidebar-item">
+                        <a href="#" class="sidebar-link">
+                            <i data-lucide="user"></i>
+                            Profile
+                        </a>
+                    </li>
+                </ul>
+                <div class="sidebar-footer">
+                    <a href="#" class="sidebar-link">
+                        <i data-lucide="settings"></i>
+                        Settings
+                    </a>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <div class="detail-grid">
+                    <div class="product-large-img">
+                        <img src="https://images.unsplash.com/photo-1582722653224-681617596ff6?w=600&auto=format&fit=crop"
+                            alt="Organic Eggs">
+                    </div>
+                    <div class="product-detail-info">
+                        <h1 class="product-title">Organic Free-Range Eggs</h1>
+
+                        <div class="chart-section">
+                            <div class="chart-header">
+                                <h2>Price History</h2>
+                            </div>
+                            <div class="chart-container">
+                                <svg width="100%" height="180" viewBox="0 0 500 180" preserveAspectRatio="none">
+                                    <!-- Grid lines -->
+                                    <line x1="0" y1="30" x2="500" y2="30" stroke="#F3F4F6" stroke-width="1" />
+                                    <line x1="0" y1="65" x2="500" y2="65" stroke="#F3F4F6" stroke-width="1" />
+                                    <line x1="0" y1="100" x2="500" y2="100" stroke="#F3F4F6" stroke-width="1" />
+                                    <line x1="0" y1="135" x2="500" y2="135" stroke="#F3F4F6" stroke-width="1" />
+
+                                    <!-- The Chart Path -->
+                                    <path d="M0,70 L80,68 L160,85 L240,110 L320,110 L400,85 L500,105"
+                                        class="chart-line" />
+
+                                    <!-- Points -->
+                                    <circle cx="0" cy="70" r="3" fill="#34D399" />
+                                    <circle cx="80" cy="68" r="3" fill="#34D399" />
+                                    <circle cx="160" cy="85" r="3" fill="#34D399" />
+                                    <circle cx="240" cy="110" r="3" fill="#34D399" />
+                                    <circle cx="320" cy="110" r="3" fill="#34D399" />
+                                    <circle cx="400" cy="85" r="3" fill="#34D399" />
+                                    <circle cx="500" cy="105" r="3" fill="#34D399" />
+
+                                    <!-- Price Labels -->
+                                    <text x="5" y="25" class="chart-axis">5.3</text>
+                                    <text x="5" y="60" class="chart-axis">5.2</text>
+                                    <text x="5" y="95" class="chart-axis">5.1</text>
+                                    <text x="5" y="130" class="chart-axis">5.0</text>
+                                    <text x="5" y="165" class="chart-axis">4.9</text>
+
+                                    <!-- Month Labels -->
+                                    <text x="0" y="178" class="chart-axis">Jan</text>
+                                    <text x="100" y="178" class="chart-axis">Feb</text>
+                                    <text x="200" y="178" class="chart-axis">Mar</text>
+                                    <text x="300" y="178" class="chart-axis">Apr</text>
+                                    <text x="400" y="178" class="chart-axis">May</text>
+                                    <text x="480" y="178" class="chart-axis">Jun</text>
+                                </svg>
+                                <div
+                                    style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 1rem;">
+                                    <div style="width: 8px; height: 8px; border-radius: 50%; background: #34D399;">
+                                    </div>
+                                    <span style="font-size: 0.75rem; color: #6B7280;">Price ($)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-grid">
+                    <!-- Card 1 -->
+                    <div class="compare-card">
+                        <div class="vendor-header">
+                            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=100&auto=format&fit=crop"
+                                alt="App" class="vendor-avatar">
+                            <h3 class="vendor-name">GrocerCompare App</h3>
+                        </div>
+                        <div class="compare-price">$5.10</div>
+                        <div class="unit-selector">
+                            <label>Unit Size:</label>
+                            <select class="unit-select">
+                                <option>1 Dozen</option>
+                            </select>
+                        </div>
+                        <ul class="compare-details">
+                            <li class="detail-item"><i data-lucide="package"></i> In Stock</li>
+                            <li class="detail-item"><i data-lucide="shopping-cart"></i> Sold by FreshMarket Direct</li>
+                            <li class="detail-item"><i data-lucide="truck"></i> Tomorrow (Standard)</li>
+                        </ul>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="compare-card">
+                        <div class="vendor-header">
+                            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=100&auto=format&fit=crop"
+                                alt="App" class="vendor-avatar">
+                            <h3 class="vendor-name">MarketPlace App</h3>
+                        </div>
+                        <div class="compare-price" style="color: #10B981;">$4.95</div>
+                        <span class="badge-cheapest">Cheapest Price!</span>
+                        <div class="unit-selector">
+                            <label>Unit Size:</label>
+                            <select class="unit-select">
+                                <option>1 Dozen</option>
+                            </select>
+                        </div>
+                        <ul class="compare-details">
+                            <li class="detail-item"><i data-lucide="package" style="color: #EF4444;"></i> Low Stock</li>
+                            <li class="detail-item"><i data-lucide="store"></i> Sold by Local Farms Co.</li>
+                            <li class="detail-item"><i data-lucide="truck"></i> 2 Days (Express)</li>
+                        </ul>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container" style="padding: 4rem 2rem; border-top: 1px solid #E5E7EB; background: #F9FAFB;">
+            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 4rem;">
+                <div>
+                    <div class="logo"
+                        style="color: #4F46E5; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+                        <i data-lucide="shopping-basket" style="color: #3B82F6;"></i>
+                        GrocerCompare
+                    </div>
+                    <p style="color: #6B7280; font-size: 0.875rem;">Compare grocery prices across platforms and save
+                        more.</p>
+                </div>
+                <div>
+                    <h4 style="font-weight: 700; margin-bottom: 1.5rem;">Quick Links</h4>
+                    <ul style="list-style: none; padding: 0; font-size: 0.875rem; color: #6B7280;">
+                        <li style="margin-bottom: 0.75rem;">How It Works</li>
+                        <li style="margin-bottom: 0.75rem;">Featured Products</li>
+                        <li style="margin-bottom: 0.75rem;">Supported Vendors</li>
+                        <li style="margin-bottom: 0.75rem;">Categories</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-weight: 700; margin-bottom: 1.5rem;">Company</h4>
+                    <ul style="list-style: none; padding: 0; font-size: 0.875rem; color: #6B7280;">
+                        <li style="margin-bottom: 0.75rem;">About Us</li>
+                        <li style="margin-bottom: 0.75rem;">Contact</li>
+                        <li style="margin-bottom: 0.75rem;">Careers</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-weight: 700; margin-bottom: 1.5rem;">Legal</h4>
+                    <ul style="list-style: none; padding: 0; font-size: 0.875rem; color: #6B7280;">
+                        <li style="margin-bottom: 0.75rem;">Privacy Policy</li>
+                        <li style="margin-bottom: 0.75rem;">Terms of Service</li>
+                        <li style="margin-bottom: 0.75rem;">Cookie Policy</li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                style="text-align: center; color: #9CA3AF; font-size: 0.75rem; margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #F3F4F6;">
+                &copy; 2026 GrocerCompare. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/compare.js"></script>
+</body>
+
+</html>

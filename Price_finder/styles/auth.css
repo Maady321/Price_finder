@@ -1,0 +1,142 @@
+/* Auth Pages */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+    padding: 2rem;
+}
+
+.auth-card {
+    background: white;
+    padding: 4rem 3rem;
+    border: 1px solid #F3F4FB;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+}
+
+.auth-header {
+    margin-bottom: 3rem;
+}
+
+.auth-header .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #4F46E5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.auth-header h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 0.5rem;
+}
+
+.auth-header p {
+    font-size: 0.9375rem;
+    color: #6B7280;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #111827;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #3B82F6;
+}
+
+.password-hint {
+    font-size: 0.8125rem;
+    color: #9CA3AF;
+    margin-top: 0.5rem;
+    line-height: 1.4;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1.5rem 0 2rem;
+    font-size: 0.875rem;
+    color: #4B5563;
+}
+
+.form-row input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 4px;
+}
+
+.btn-auth {
+    width: 100%;
+    background: #4F9CF9;
+    /* Closer to the light blue in the design */
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-auth:hover {
+    opacity: 0.9;
+}
+
+.auth-footer {
+    margin-top: 2rem;
+    font-size: 0.875rem;
+    color: #4B5563;
+}
+
+.auth-footer a {
+    color: #3B82F6;
+    font-weight: 500;
+}
+
+.auth-social {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #F3F4FB;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.social-img {
+    width: 24px;
+    height: 24px;
+    filter: grayscale(1);
+    opacity: 0.5;
+}

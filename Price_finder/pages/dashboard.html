@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - GrocerCompare</title>
+    <link rel="stylesheet" href="../styles/common.css" />
+    <link rel="stylesheet" href="../styles/dashboard.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../js/api.js"></script>
+  </head>
+
+  <body>
+    <div class="app-container">
+      <header class="top-navbar">
+        <a href="index.html" class="logo">
+          <i data-lucide="shopping-basket" style="color: #3b82f6"></i>
+          GrocerCompare
+        </a>
+        <nav class="main-nav">
+          <a href="dashboard.html" class="active">Dashboard</a>
+          <a href="products.html">Products</a>
+        </nav>
+        <div class="top-search">
+          <input
+            type="text"
+            id="trackUrlInput"
+            placeholder="Paste Zepto or Blinkit URL to track..."
+          />
+          <button
+            id="trackBtn"
+            style="
+              padding: 0.5rem 1rem;
+              background: #3b82f6;
+              color: white;
+              border-radius: 6px;
+              border: none;
+              cursor: pointer;
+              margin-left: 0.5rem;
+            "
+          >
+            Track
+          </button>
+        </div>
+        <div
+          class="user-actions"
+          style="display: flex; align-items: center; gap: 1rem"
+        >
+          <button
+            id="logoutBtn"
+            style="
+              background: none;
+              border: none;
+              cursor: pointer;
+              color: #6b7280;
+            "
+          >
+            <i data-lucide="log-out"></i>
+          </button>
+          <img
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop"
+            alt="User"
+            class="user-avatar"
+          />
+        </div>
+      </header>
+
+      <div class="layout-body">
+        <aside class="sidebar">
+          <ul class="sidebar-menu">
+            <li class="sidebar-item">
+              <a href="dashboard.html" class="sidebar-link active">
+                <i data-lucide="layout-dashboard"></i>
+                Dashboard
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="products.html" class="sidebar-link">
+                <i data-lucide="shopping-bag"></i>
+                Products
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#" class="sidebar-link">
+                <i data-lucide="shopping-cart"></i>
+                Cart
+              </a>
+            </li>
+            <li class="sidebar-item">
+              <a href="#" class="sidebar-link">
+                <i data-lucide="user"></i>
+                Profile
+              </a>
+            </li>
+          </ul>
+          <div class="sidebar-footer">
+            <a href="#" class="sidebar-link">
+              <i data-lucide="settings"></i>
+              Settings
+            </a>
+          </div>
+        </aside>
+
+        <main class="main-content">
+          <div class="dashboard-grid">
+            <div class="dashboard-left">
+              <section class="trending">
+                <div class="section-header">
+                  <h2>Trending Products</h2>
+                </div>
+                <div class="product-grid">
+                  <div class="product-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=300&auto=format&fit=crop"
+                      alt="Avocado"
+                      class="product-image"
+                    />
+                    <div class="product-body">
+                      <h3 class="product-name">Organic Avocado (Large)</h3>
+                      <div class="product-footer">
+                        <button class="add-btn">
+                          <i data-lucide="plus-circle" size="16"></i> Add
+                        </button>
+                        <span class="product-price">₹2.99/ea</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="product-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1603048297172-c92544798d5e?w=300&auto=format&fit=crop"
+                      alt="Steak"
+                      class="product-image"
+                    />
+                    <div class="product-body">
+                      <h3 class="product-name">Grass-fed Beef Steak (1lb)</h3>
+                      <div class="product-footer">
+                        <button class="add-btn">
+                          <i data-lucide="plus-circle" size="16"></i> Add
+                        </button>
+                        <span class="product-price">₹12.50/lb</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="product-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=300&auto=format&fit=crop"
+                      alt="Bread"
+                      class="product-image"
+                    />
+                    <div class="product-body">
+                      <h3 class="product-name">Artisan Sourdough Bread</h3>
+                      <div class="product-footer">
+                        <button class="add-btn">
+                          <i data-lucide="plus-circle" size="16"></i> Add
+                        </button>
+                        <span class="product-price">₹4.75</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="price-drops">
+                <div class="section-header">
+                  <h2>Recently Price-Dropped Items</h2>
+                </div>
+                <div class="price-drop-card">
+                  <div class="price-drop-list">
+                    <div class="price-drop-item">
+                      <span class="item-name">Organic Whole Milk (Gallon)</span>
+                      <div class="item-prices">
+                        <span class="old-price">$6.99</span>
+                        <span class="new-price">$5.49</span>
+                        <span class="drop-percent">-21%</span>
+                      </div>
+                    </div>
+                    <div class="price-drop-item">
+                      <span class="item-name">Free-range Eggs (Dozen)</span>
+                      <div class="item-prices">
+                        <span class="old-price">$4.25</span>
+                        <span class="new-price">$3.80</span>
+                        <span class="drop-percent">-10%</span>
+                      </div>
+                    </div>
+                    <div class="price-drop-item">
+                      <span class="item-name">Almond Butter (16oz)</span>
+                      <div class="item-prices">
+                        <span class="old-price">$9.99</span>
+                        <span class="new-price">$7.99</span>
+                        <span class="drop-percent">-20%</span>
+                      </div>
+                    </div>
+                    <div class="price-drop-item">
+                      <span class="item-name">Fresh Salmon Fillet (1lb)</span>
+                      <div class="item-prices">
+                        <span class="old-price">$18.00</span>
+                        <span class="new-price">$14.99</span>
+                        <span class="drop-percent">-17%</span>
+                      </div>
+                    </div>
+                    <div class="price-drop-item">
+                      <span class="item-name">Spinach Bag (10oz)</span>
+                      <div class="item-prices">
+                        <span class="old-price">$3.50</span>
+                        <span class="new-price">$2.75</span>
+                        <span class="drop-percent">-21%</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="cheapest-deals">
+                <div class="section-header">
+                  <h2>Cheapest Deals Today</h2>
+                </div>
+                <div class="product-grid">
+                  <div class="product-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1543218064-42bc305e996c?w=300&auto=format&fit=crop"
+                      alt="Bananas"
+                      class="product-image"
+                    />
+                    <div class="product-body">
+                      <h3 class="product-name">Bananas (Organic)</h3>
+                      <div class="product-footer">
+                        <button class="add-btn">
+                          <i data-lucide="plus-circle" size="16"></i> Add
+                        </button>
+                        <span class="product-price">$0.69/lb</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="product-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1607623814075-e452ae2458bb?w=300&auto=format&fit=crop"
+                      alt="Chicken"
+                      class="product-image"
+                    />
+                    <div class="product-body">
+                      <h3 class="product-name">Chicken Breast (Boneless)</h3>
+                      <div class="product-footer">
+                        <button class="add-btn">
+                          <i data-lucide="plus-circle" size="16"></i> Add
+                        </button>
+                        <span class="product-price">$5.99/lb</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="product-card">
+                    <img
+                      src="https://images.unsplash.com/photo-1518977676601-b53f02ac6d31?w=300&auto=format&fit=crop"
+                      alt="Potatoes"
+                      class="product-image"
+                    />
+                    <div class="product-body">
+                      <h3 class="product-name">Potatoes (Russet, 5lb)</h3>
+                      <div class="product-footer">
+                        <button class="add-btn">
+                          <i data-lucide="plus-circle" size="16"></i> Add
+                        </button>
+                        <span class="product-price">$3.49/bag</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <div class="dashboard-right">
+              <section class="filter-card">
+                <h2>Quick Filters</h2>
+                <div class="filter-group">
+                  <h3>Category</h3>
+                  <div class="filter-badge-grid">
+                    <span class="filter-badge active">Produce</span>
+                    <span class="filter-badge">Dairy</span>
+                    <span class="filter-badge">Meat</span>
+                    <span class="filter-badge">Snacks</span>
+                    <span class="filter-badge">Beverages</span>
+                  </div>
+                </div>
+                <div class="filter-group">
+                  <h3>Price Range</h3>
+                  <input type="range" style="width: 100%; margin: 1rem 0" />
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: space-between;
+                      font-size: 0.75rem;
+                      color: #9ca3af;
+                    "
+                  >
+                    <span>$0</span>
+                    <span>$100+</span>
+                  </div>
+                </div>
+                <button class="apply-btn">Apply Filters</button>
+              </section>
+
+              <section class="filter-card">
+                <h2>Saved Searches</h2>
+                <ul class="saved-search-list">
+                  <li class="saved-search-item">
+                    <i data-lucide="search"></i> Weekly Essentials
+                  </li>
+                  <li class="saved-search-item">
+                    <i data-lucide="tag"></i> Organic Groceries
+                  </li>
+                  <li class="saved-search-item">
+                    <i data-lucide="dollar-sign"></i> Best Value Meats
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <footer>
+      <div
+        class="container"
+        style="
+          padding: 4rem 2rem;
+          border-top: 1px solid #e5e7eb;
+          background: #f9fafb;
+        "
+      >
+        <div
+          style="
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 4rem;
+          "
+        >
+          <div>
+            <div
+              class="logo"
+              style="
+                color: #4f46e5;
+                font-weight: 700;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+                margin-bottom: 1rem;
+              "
+            >
+              <i data-lucide="shopping-basket" style="color: #3b82f6"></i>
+              GrocerCompare
+            </div>
+            <p style="color: #6b7280; font-size: 0.875rem">
+              Compare grocery prices across platforms and save more.
+            </p>
+          </div>
+          <div>
+            <h4 style="font-weight: 700; margin-bottom: 1.5rem">Quick Links</h4>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                font-size: 0.875rem;
+                color: #6b7280;
+              "
+            >
+              <li style="margin-bottom: 0.75rem">How It Works</li>
+              <li style="margin-bottom: 0.75rem">Featured Products</li>
+              <li style="margin-bottom: 0.75rem">Supported Vendors</li>
+              <li style="margin-bottom: 0.75rem">Categories</li>
+            </ul>
+          </div>
+          <div>
+            <h4 style="font-weight: 700; margin-bottom: 1.5rem">Company</h4>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                font-size: 0.875rem;
+                color: #6b7280;
+              "
+            >
+              <li style="margin-bottom: 0.75rem">About Us</li>
+              <li style="margin-bottom: 0.75rem">Contact</li>
+              <li style="margin-bottom: 0.75rem">Careers</li>
+            </ul>
+          </div>
+          <div>
+            <h4 style="font-weight: 700; margin-bottom: 1.5rem">Legal</h4>
+            <ul
+              style="
+                list-style: none;
+                padding: 0;
+                font-size: 0.875rem;
+                color: #6b7280;
+              "
+            >
+              <li style="margin-bottom: 0.75rem">Privacy Policy</li>
+              <li style="margin-bottom: 0.75rem">Terms of Service</li>
+              <li style="margin-bottom: 0.75rem">Cookie Policy</li>
+            </ul>
+          </div>
+        </div>
+        <div
+          style="
+            text-align: center;
+            color: #9ca3af;
+            font-size: 0.75rem;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid #f3f4f6;
+          "
+        >
+          &copy; 2026 GrocerCompare. All rights reserved.
+        </div>
+      </div>
+    </footer>
+    <script src="../js/common.js"></script>
+    <script src="../js/dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GrocerCompare - Compare grocery prices across platforms</title>
+    <link rel="stylesheet" href="../styles/common.css" />
+    <link rel="stylesheet" href="../styles/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../js/api.js"></script>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div
+        class="container"
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          width: 100%;
+        "
+      >
+        <a href="index.html" class="logo" style="color: #4f46e5">
+          <i data-lucide="shopping-basket" style="color: #3b82f6"></i>
+          GrocerCompare
+        </a>
+        <nav class="nav-links">
+          <a href="login.html" class="nav-link">Login</a>
+          <a
+            href="register.html"
+            class="btn-register"
+            style="background: #3b82f6; border-radius: 6px"
+            >Register</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Compare grocery prices<br />across platforms.</h1>
+          <p>
+            Find the best deals on your favorite items from all your trusted<br />stores
+            in one place.
+          </p>
+          <div class="search-container">
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Search for groceries..."
+            />
+            <button class="search-btn">
+              <i data-lucide="search" size="18"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured">
+        <div class="container">
+          <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+              <img
+                src="https://images.unsplash.com/photo-1560806887-1e4cd0b6bcd6?w=400&auto=format&fit=crop"
+                alt="Organic Gala Apples"
+                class="product-image"
+              />
+              <div class="vendor-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Walmart_logo.svg"
+                  alt="Walmart"
+                  class="vendor-icon"
+                />
+                <span class="badge-best">Best Price</span>
+              </div>
+              <h3 class="product-name">Organic Gala Apples</h3>
+              <div class="product-footer">
+                <p class="product-price">₹2.99/lb</p>
+                <a href="compare.html" class="view-link">View</a>
+              </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+              <img
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&auto=format&fit=crop"
+                alt="Whole Wheat Sliced Bread"
+                class="product-image"
+              />
+              <div class="vendor-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Whole_Foods_Market_201x_logo.svg"
+                  alt="Whole Foods"
+                  class="vendor-icon"
+                />
+                <span class="badge-best">Best Price</span>
+              </div>
+              <h3 class="product-name">Whole Wheat Sliced Bread</h3>
+              <div class="product-footer">
+                <p class="product-price">$3.49</p>
+                <a href="compare.html" class="view-link">View</a>
+              </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+              <img
+                src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&auto=format&fit=crop"
+                alt="Fresh Atlantic Salmon Fillet"
+                class="product-image"
+              />
+              <div class="vendor-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/0/05/Stater_Bros._Markets_logo.svg"
+                  alt="Vendor"
+                  class="vendor-icon"
+                />
+                <span class="badge-best">Best Price</span>
+              </div>
+              <h3 class="product-name">Fresh Atlantic Salmon Fillet</h3>
+              <div class="product-footer">
+                <p class="product-price">$9.99/lb</p>
+                <a href="compare.html" class="view-link">View</a>
+              </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card">
+              <img
+                src="https://images.unsplash.com/photo-1563636619-e9108b93559a?w=400&auto=format&fit=crop"
+                alt="Unsweetened Almond Milk"
+                class="product-image"
+              />
+              <div class="vendor-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Walmart_logo.svg/2560px-Walmart_logo.svg.png"
+                  alt="Walmart"
+                  class="vendor-icon"
+                />
+                <span class="badge-best">Best Price</span>
+              </div>
+              <h3 class="product-name">Unsweetened Almond Milk</h3>
+              <div class="product-footer">
+                <p class="product-price">$3.79</p>
+                <a href="compare.html" class="view-link">View</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-it-works">
+        <div class="container">
+          <h2 class="section-title">How GrocerCompare Works</h2>
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-icon">
+                <i data-lucide="search" size="48"></i>
+              </div>
+              <h3>Search for Products</h3>
+              <p>
+                Effortlessly find your desired groceries across a wide range of
+                categories and brands with our powerful search.
+              </p>
+            </div>
+            <div class="step-card">
+              <div class="step-icon">
+                <i data-lucide="monitor" size="48"></i>
+              </div>
+              <h3>Compare Prices</h3>
+              <p>
+                Instantly compare prices from multiple local and online grocery
+                stores to ensure you get the best deal.
+              </p>
+            </div>
+            <div class="step-card">
+              <div class="step-icon">
+                <i data-lucide="piggy-bank" size="48"></i>
+              </div>
+              <h3>Save Money</h3>
+              <p>
+                Make informed purchasing decisions and watch your savings grow
+                with every shopping trip.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stores">
+        <div class="container">
+          <h2 class="section-title">Supported by Your Favorite Stores</h2>
+          <div class="stores-grid">
+            <div class="store-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Blinkit_logo.svg?20220316130459"
+                alt="Blinkit"
+                style="height: 35px"
+              />
+            </div>
+            <div class="store-logo">
+              <h2 style="font-weight: 800; color: #7e3af2">Zepto</h2>
+            </div>
+            <div class="store-logo">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Logo_of_Amazon.svg"
+                alt="Amazon"
+                style="height: 30px"
+              />
+            </div>
+            <div class="store-logo">
+              <h2 style="font-weight: 800; color: #2874f0">Flipkart</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories">
+        <div class="container">
+          <h2 class="section-title">Explore Our Categories</h2>
+          <div class="cat-grid">
+            <div class="cat-card">
+              <img
+                src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=500&auto=format&fit=crop"
+                alt="Fresh Produce"
+              />
+              <div class="cat-overlay">
+                <h4>Fresh Produce</h4>
+                <p>120 items</p>
+              </div>
+            </div>
+            <div class="cat-card">
+              <img
+                src="https://images.unsplash.com/photo-1528498033373-3c6c08e93d79?w=500&auto=format&fit=crop"
+                alt="Dairy & Eggs"
+              />
+              <div class="cat-overlay">
+                <h4>Dairy & Eggs</h4>
+                <p>85 items</p>
+              </div>
+            </div>
+            <div class="cat-card">
+              <img
+                src="https://images.unsplash.com/photo-1607623814075-e452ae2458bb?w=500&auto=format&fit=crop"
+                alt="Meat & Seafood"
+              />
+              <div class="cat-overlay">
+                <h4>Meat & Seafood</h4>
+                <p>90 items</p>
+              </div>
+            </div>
+            <div class="cat-card">
+              <img
+                src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?w=500&auto=format&fit=crop"
+                alt="Pantry Staples"
+              />
+              <div class="cat-overlay">
+                <h4>Pantry Staples</h4>
+                <p>150 items</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <div
+              class="logo footer-logo"
+              style="color: #4f46e5; margin-bottom: 1rem"
+            >
+              <i data-lucide="shopping-basket" style="color: #3b82f6"></i>
+              GrocerCompare
+            </div>
+            <p class="footer-text">
+              Compare grocery prices across platforms and save more.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i data-lucide="facebook" size="18"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i data-lucide="twitter" size="18"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i data-lucide="instagram" size="18"></i
+              ></a>
+            </div>
+          </div>
+          <div>
+            <h4 class="footer-title">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="#">How it Works</a></li>
+              <li><a href="#">Featured Products</a></li>
+              <li><a href="#">Supported Vendors</a></li>
+              <li><a href="#">Categories</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-title">Company</h4>
+            <ul class="footer-links">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-title">Legal</h4>
+            <ul class="footer-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2026 GrocerCompare. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/common.js"></script>
+    <script src="../js/index.js"></script>
+  </body>
+</html>
